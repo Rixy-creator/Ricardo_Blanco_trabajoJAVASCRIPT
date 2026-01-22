@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Productos</title>
+    <script>
+    (function () {
+        const theme = localStorage.getItem("theme");
+        if (theme === "dark") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    })();
+    </script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Creamos la barra de navegación mediante Bootstrap -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top" id="mainNavbar">
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">AnimeGOD</a>
+
+        <!-- Toggle MODO OSCURO (SIEMPRE visible) -->
+        <button id="themeToggle" class="btn border-0 ms-auto me-2">
+            <i class="bi bi-moon-fill" id="themeIcon"></i>
+        </button>
+
+        <!-- Botón hamburguesa -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú colapsable -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="galeria.html">Galería de productos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="presupuesto.html">Presupuesto</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    </nav>
+
+    <!-- Sección de bienvenida -->
+    <section class="text-center">
+        <h1>¡Bienvenido a nuestra galería de productos!</h1>
+    </section>
+
+    <!-- Sección de descripción de la web de galeria de productos -->
+    <section class="text-center">
+    <h2>Sección de productos</h2>
+    <div>
+        <p>Aquí podrás ver las últimas ofertas de nuestros productos en figuras y mangas. ¡No te lo pierdas antes
+            de que se acaben!
+        </p>
+    </div>
+    </section>
+
+    <!-- Venta de productos -->
+    <section id="figuras" class="container my-5 text-center">
+    <h2 class="mb-4">Figuras de anime</h2>
+    <div id="contenedor-figuras" class="row g-4">
+        <!-- Aquí se generan los contenedores mediante json y js -->
+    </div>
+    </section>
+
+    <section id="mangas" class="container my-5 text-center">
+    <h2 class="mb-4">Mangas</h2>
+    <div id="contenedor-mangas" class="row g-4">
+        <!-- Aquí se generan los contenedores mediante json y js -->
+    </div>
+    </section>
+
+
+    <footer class="bg-dark text-light mt-5">
+    <div class="container py-4">
+        <div class="row">
+
+        <!-- REDES SOCIALES -->
+        <div class="col-md-4 mb-3">
+            <h3 class="fs-4">Redes sociales</h3>
+            <a href="#" class="me-2">
+            <img src="../images/facebook-icon.png" alt="Facebook icono" width="30">
+            </a>
+            <a href="#" class="me-2">
+            <img src="../images/instagram-icon.png" alt="Instagram icono" width="30">
+            </a>
+            <a href="#">
+            <img src="../images/twitter-icon.png" alt="Twitter icono" width="30">
+            </a>
+        </div>
+
+        <!-- DIRECCIÓN -->
+        <div class="col-md-4 mb-3">
+            <h3 class="fs-4">Dirección</h3>
+            <p class="mb-0">
+            Calle Ficción 123<br>
+            03001 Alicante<br>
+            España
+            </p>
+        </div>
+
+        <!-- AVISO LEGAL -->
+        <div class="col-md-4 mb-3">
+            <h3 class="fs-4">Aviso legal</h3>
+            <p class="mb-0">
+            © 2026 AnimeGOD Store<br>
+            Todos los derechos reservados
+            </p>
+        </div>
+
+        </div>
+
+    </div>
+    </footer>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/galeria.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

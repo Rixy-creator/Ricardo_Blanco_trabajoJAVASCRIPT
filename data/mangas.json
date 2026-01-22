@@ -1,0 +1,22 @@
+{
+    "productos": [
+        {
+        "nombre": "Colección completa Jujustsu Kaisen",
+        "precio": 199.99,
+        "oferta": 149.99,
+        "imagen": "../images/Manga Sukuna.jpeg"
+        },
+        {
+        "nombre": "Colección completa One Piece",
+        "precio": 899.99,
+        "oferta": 799.99,
+        "imagen": "../images/Manga One Piece.jpg"
+        },
+        {
+        "nombre": "Colección completa Dragon Ball GT",
+        "precio": 99.99,
+        "oferta": 69.99,
+        "imagen": "../images/Manga GT.jpg"
+        }
+    ]
+}

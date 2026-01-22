@@ -1,0 +1,22 @@
+    {
+    "noticias": [
+        {
+        "titulo": "Demon Slayer anuncia nuevo arco para febrero",
+        "fecha": "2026-02-03",
+        "descripcion": "Ufotable ha confirmado el estreno del nuevo arco de Kimetsu no Yaiba, que continuará la historia tras el Arco del Entrenamiento Hashira.",
+        "imagen": "images/Demon slayer portada.jpeg"
+        },
+        {
+        "titulo": "Solo Leveling confirma nuevos episodios en febrero",
+        "fecha": "2026-02-10",
+        "descripcion": "El anime basado en el popular manhwa coreano estrenará nuevos episodios durante el mes de febrero.",
+        "imagen": "images/Solo leveling portada.jpg"
+        },
+        {
+        "titulo": "My Hero Academia revela tráiler de su nueva temporada",
+        "fecha": "2026-02-18",
+        "descripcion": "Bones ha publicado el primer tráiler oficial de la nueva temporada de Boku no Hero Academia, con estreno previsto para finales de febrero.",
+        "imagen": "images/My hero academia portada.jpg"
+        }
+    ]
+    }

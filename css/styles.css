@@ -1,0 +1,387 @@
+    /* Contenedor noticias */
+    #noticias-enero {
+    padding: 2rem;
+    }
+
+    #contenedor-noticias-enero {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    }
+
+    #noticias-febrero {
+    padding: 2rem;
+    }
+
+    #contenedor-noticias-febrero {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    }
+
+    .noticia {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    background-color: #fff;
+    }
+
+    .noticia img {
+    width: 100%;
+    height: auto;
+    }
+
+    .noticia h3 {
+    margin-top: 0.5rem;
+    }
+
+    .fecha {
+    font-size: 0.9rem;
+    color: #666;
+    }
+
+    /* Contenedores */
+    section {
+    background-color: #ffffff;
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+    border-radius: 8px;
+    }
+
+    /* Cuerpo de la web */
+    body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #b43a3a;
+    background: linear-gradient(1deg, rgb(210, 36, 36) 0%, rgba(253, 126, 29, 1) 50%, rgba(252, 243, 69, 1) 100%);
+    color: #1f1f1f;
+    margin: 0;
+    padding-top: 70px; /* Para evitar que el contenido quede oculto detrás de la barra de navegación fija */
+    }
+
+    /* Tipografía */
+    h1, h2 {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #111111;
+    }
+
+    h1 {
+    font-size: 2.5rem;
+    }
+
+    h2 {
+    font-size: 1.8rem;
+    }
+
+    p {
+    line-height: 1.6;
+    font-size: 1rem;
+    }
+
+    /* Galeria */
+    .galeria-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .card-img-top {
+        height: 250px;
+        object-fit: contain;
+        padding: 1rem;
+    }
+
+    /* Presupuesto */
+    form {
+        background-color: #ffffff;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    fieldset {
+        border: 1px solid #dee2e6;
+        border-radius: 10px;
+        padding: 1.5rem;
+    }
+
+    legend {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #212529;
+        padding: 0 10px;
+    }
+
+    .form-control:focus {
+        border-color: #6f42c1;
+        box-shadow: 0 0 0 0.2rem rgba(111, 66, 193, 0.25);
+    }
+
+    .btn-dark {
+        background-color: #212529;
+        border-radius: 8px;
+    }
+
+    .btn-secondary {
+        border-radius: 8px;
+    }
+
+    /* Mapa de contacto */
+    #mapa {
+        height: 400px;
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    section h2 {
+        margin-bottom: 1rem;
+    }
+
+    section p {
+        margin-bottom: 0.75rem;
+        line-height: 1.6;
+    }
+
+    /* Footer */
+    footer a {
+        text-decoration: none;
+    }
+
+    footer a img {
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    footer a:hover img {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+
+    /* Implementación del modo claro y oscuro */
+    /* Fondo general */
+    .dark-mode body {
+        background: linear-gradient(180deg, #0f0c29, #302b63, #24243e);
+    }
+
+    /* Navbar */
+    /* Navbar oscuro (mismo tono Bootstrap) */
+    .dark-mode #mainNavbar {
+        background-color: #212529 !important;
+    }
+
+    /* Texto y enlaces del navbar */
+    .dark-mode #mainNavbar .navbar-brand,
+    .dark-mode #mainNavbar .nav-link {
+        color: #f8f9fa !important;
+    }
+
+    /* Enlace activo */
+    .dark-mode #mainNavbar .nav-link.active {
+        color: #0d6efd !important;
+    }
+
+    /* Evitamos que el container-fluid del navbar cambie de tono */
+    .dark-mode #mainNavbar .container-fluid {
+        background-color: transparent;
+    }
+
+    /* Botones toggle (luna y sol) */
+    /* Visible en modo claro */
+    #themeToggle {
+        border-radius: 20%;
+        padding: 0.45rem 0.6rem;
+        transition: background-color 0.2s ease, color 0.2s ease;
+        color: #212529;
+    }
+
+    /* Hover en modo claro */
+    #themeToggle:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+    }
+
+    /* Visible en modo oscuro */
+    .dark-mode #themeToggle {
+        color: #f8f9fa;
+    }
+
+    /* Hover en modo oscuro */
+    .dark-mode #themeToggle:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    }
+
+    /* Eliminamos focus/outline */
+    #themeToggle:focus,
+    #themeToggle:active {
+        outline: none;
+        box-shadow: none;
+    }
+
+    /* Texto en modo oscuro */
+    .dark-mode h1,
+    .dark-mode h2,
+    .dark-mode h3,
+    .dark-mode p {
+        color: #f8f9fa;
+    }
+
+    /* Contenedores y secciones */
+    /* Secciones informativas (excluye navbar y footer) */
+    .dark-mode section,
+    .dark-mode .container {
+        background-color: rgba(33, 37, 41, 0.85);
+        border-radius: 12px;
+    }
+
+    /* Noticias JSON */
+    .dark-mode .noticia {
+        background-color: #2e2e3e;
+        color: #f1f1f1;
+    }
+
+    .dark-mode .fecha {
+        color: #b0b0b0;
+    }
+
+    /* Cards de Bootstrap */
+    .dark-mode .card {
+        background-color: #1e1e2f;
+        color: #f8f9fa;
+        border: none;
+    }
+
+    .dark-mode .card-title,
+    .dark-mode .card-text {
+        color: #f8f9fa;
+    }
+
+    /* Formulario */
+    .dark-mode form {
+        background-color: #1e1e2f;
+        color: #f8f9fa;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Fieldset */
+    .dark-mode fieldset {
+        background-color: #2b2b3d;
+        border: 1px solid #444;
+    }
+
+    /* Legend */
+    .dark-mode legend {
+        color: #f8f9fa;
+    }
+
+    /* Labels */
+    .dark-mode label {
+        color: #f1f1f1;
+    }
+
+    /* Inputs, selects y textarea */
+    .dark-mode input,
+    .dark-mode select,
+    .dark-mode textarea {
+        background-color: #1e1e2f;
+        color: #f8f9fa;
+        border: 1px solid #555;
+    }
+
+    /* Placeholder */
+    .dark-mode input::placeholder,
+    .dark-mode textarea::placeholder {
+        color: #b0b0b0;
+    }
+
+    /* Inputs focus */
+    .dark-mode input:focus,
+    .dark-mode select:focus,
+    .dark-mode textarea:focus {
+        background-color: #1e1e2f;
+        color: #ffffff;
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    }
+
+    /* Checkboxes y radios */
+    .dark-mode .form-check-input {
+        background-color: #1e1e2f;
+        border-color: #555;
+    }
+
+    .dark-mode .form-check-input:checked {
+        background-color: #0d6efd;
+        border-color: #0d6efd;
+    }
+
+    /* Texto de ayuda (small, feedback, etc.) */
+    .dark-mode small,
+    .dark-mode .form-text,
+    .dark-mode .invalid-feedback,
+    .dark-mode .valid-feedback {
+        color: #d1d1d1;
+    }
+
+    /* Botones primarios */
+    .dark-mode .btn-primary {
+        background-color: #0d6efd;
+        border-color: #0d6efd;
+    }
+
+    /* Botón comprar */
+    .dark-mode .btn-comprar {
+        background-color: #0d6efd;
+        border-color: #0d6efd;
+        color: #ffffff;
+    }
+
+    .dark-mode .btn-comprar:hover {
+        background-color: #0b5ed7;
+        border-color: #0b5ed7;
+    }
+
+    /* Implementamos transiciones suaves para los cambios de modo claro a oscuro */
+    /* Transición manual */
+    .theme-transition * {
+    transition: background-color 0.35s ease,
+                color 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+    }
+
+    /* Icono del toggle */
+    #themeIcon {
+        transition: transform 0.4s ease;
+    }
+
+    /* Pequeña rotación al cambiar de modo */
+    body.dark-mode #themeIcon {
+        transform: rotate(180deg);
+    }
+
+    /* Validación de formulario */
+    /* Focus normal */
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #198754; /* verde */
+        box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+    }
+
+    /* Campo inválido */
+    .form-control.is-invalid,
+    .form-select.is-invalid {
+        border-color: #dc3545;
+    }
+
+    .form-control.is-invalid:focus,
+    .form-select.is-invalid:focus {
+        box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+    }
+
+    /* Campo válido */
+    .form-control.is-valid,
+    .form-select.is-valid {
+        border-color: #198754;
+    }
+
+    .form-control.is-valid:focus,
+    .form-select.is-valid:focus {
+        box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+    }

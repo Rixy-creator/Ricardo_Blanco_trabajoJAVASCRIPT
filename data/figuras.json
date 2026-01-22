@@ -1,0 +1,22 @@
+{
+    "productos": [
+        {
+        "nombre": "Figura Gojo Satoru",
+        "precio": 59.99,
+        "oferta": 49.99,
+        "imagen": "../images/Figura Gojo.jpg"
+        },
+        {
+        "nombre": "Figura Luffy Gear 5",
+        "precio": 69.99,
+        "oferta": 59.99,
+        "imagen": "../images/Figura Luffy Gear 5.jpeg"
+        },
+        {
+        "nombre": "Figura goku Super Sayan 4",
+        "precio": 69.99,
+        "oferta": 59.99,
+        "imagen": "../images/Figura Goku ssj4.jpg"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+    {
+    "noticias": [
+        {
+        "titulo": "Confirmada la temporada 3 de Jujutsu Kaisen",
+        "fecha": "2026-01-10",
+        "descripcion": "MAPPA ha confirmado oficialmente la tercera temporada del anime, centrada en el arco del Culling Game.",
+        "imagen": "images/Jujutsu kaisen portada.jpeg"
+        },
+        {
+        "titulo": "One Piece anuncia nuevo arco en 2026",
+        "fecha": "2026-01-05",
+        "descripcion": "Eiichiro Oda ha revelado detalles del nuevo arco que llegará al anime este año.",
+        "imagen": "images/One piece portada.jpeg"
+        },
+        {
+        "titulo": "Chainsaw Man confirma película",
+        "fecha": "2025-12-20",
+        "descripcion": "La película cubrirá el arco de Reze y se estrenará en cines japoneses.",
+        "imagen": "images/Chainsaw man portada.png"
+        }
+    ]
+    }
+
